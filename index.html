@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DataAnalyst.io — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<header class="navbar">
+  <div class="container navbar__inner">
+    <a href="#top" class="logo">Rizqy<span> Amanda</span></a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#hero" class="active">Portfolio</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#projects">Projects</a>
+      <a href="about.html">About</a>
+    </nav>
+
+    <div class="navbar__actions">
+      <button id="themeToggle" class="theme-toggle" aria-label="Ganti mode tampilan" title="Ganti mode terang/gelap">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+      </button>
+      <a href="#contact" class="btn btn--primary">Contact Me</a>
+      <button id="navToggle" class="nav-toggle" aria-label="Buka menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__copy" data-reveal>
+        <h1>Turning Complex Data into <span class="text-accent">Predictive Insights</span></h1>
+        <p class="hero__desc">Specializing in end-to-end data pipelines, advanced machine learning models, and interactive visualizations that translate raw variables into clear strategic advantages.</p>
+        <div class="hero__cta">
+          <a href="#projects" class="btn btn--primary">View Projects</a>
+          <a href="#" class="btn btn--ghost" id="downloadCv">Download CV</a>
+        </div>
+      </div>
+
+      <div class="hero__card" data-reveal>
+        <div class="hero__photo">
+          <img src="assets/profile.jpg" alt="Rizqy Amanda" class="profile-pic">
+        </div>
+        <div class="hero__badge">
+          <span class="pill">Hi, I'm Rizqy Amanda</span>
+          <p class="hero__role">Information System Student</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERTISE ===== -->
+  <section class="section" id="expertise">
+    <div class="container">
+      <p class="eyebrow" data-reveal>Expertise</p>
+      <h2 data-reveal>Technical Toolbox</h2>
+
+      <div class="cards-grid" data-reveal>
+        <article class="card">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+          </div>
+          <h3>Data Analytics</h3>
+          <p>Exploratory analysis, statistical hypothesis testing, and rigorous ETL cleaning processes.</p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">Excel</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 0-4 4v1.17A4 4 0 0 0 4 11v0a4 4 0 0 0 1.34 7.45A4 4 0 0 0 9 22h6a4 4 0 0 0 3.66-3.55A4 4 0 0 0 20 11v0a4 4 0 0 0-4-3.83V6a4 4 0 0 0-4-4Z"></path><path d="M12 6v16M9 11h0M15 11h0M9 16h0M15 16h0"></path></svg>
+          </div>
+          <h3>Machine Learning</h3>
+          <p>Predictive modeling using Scikit-learn, TensorFlow, and advanced ensemble methods.</p>
+          <div class="tags">
+            <span class="tag">TensorFlow</span>
+            <span class="tag">PyTorch</span>
+            <span class="tag">NLP</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><path d="M17 14v3M15.5 17h3"></path></svg>
+          </div>
+          <h3>Interactive Deployment</h3>
+          <p>Converting models into production-ready dashboards and high-performance APIs.</p>
+          <div class="tags">
+            <span class="tag">Tableau</span>
+            <span class="tag">Streamlit</span>
+            <span class="tag">FastAPI</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section section--muted" id="projects">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <div>
+          <p class="eyebrow">My Project</p>
+          <h2>Selected Case Studies</h2>
+        </div>
+        <a href="projects.html" class="link-arrow">View all work <span>&rarr;</span></a>
+      </div>
+
+      <div class="case-study" data-reveal>
+        <div class="case-study__media">
+          <svg viewBox="0 0 420 320" class="chart-art" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#3a3a4d"/>
+                <stop offset="100%" stop-color="#22222e"/>
+              </linearGradient>
+            </defs>
+            <rect width="420" height="320" fill="#23232f"/>
+            <g>
+              <rect x="50" y="250" width="22" height="40" fill="url(#barGrad)"/>
+              <rect x="85" y="230" width="22" height="60" fill="url(#barGrad)"/>
+              <rect x="120" y="205" width="22" height="85" fill="url(#barGrad)"/>
+              <rect x="155" y="180" width="22" height="110" fill="url(#barGrad)"/>
+              <rect x="190" y="150" width="22" height="140" fill="url(#barGrad)"/>
+              <rect x="225" y="120" width="22" height="170" fill="url(#barGrad)"/>
+              <rect x="260" y="95" width="22" height="195" fill="url(#barGrad)"/>
+              <rect x="295" y="70" width="22" height="220" fill="url(#barGrad)"/>
+              <rect x="330" y="50" width="22" height="240" fill="url(#barGrad)"/>
+            </g>
+            <path d="M55 270 C150 270 220 150 360 60" stroke="#ff6b8b" stroke-width="6" fill="none" stroke-linecap="round"/>
+            <path d="M340 50 L362 58 L352 80" stroke="#ff6b8b" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="case-study__body">
+          <div class="case-study__top">
+            <h3>FinTech Fraud Prediction Engine</h3>
+            <span class="meta">2023 &bull; ML</span>
+          </div>
+          <div class="case-study__cols">
+            <div>
+              <p class="label">Business Challenge</p>
+              <p>Reducing $2M/year losses from undetected fraudulent credit transactions.</p>
+            </div>
+            <div>
+              <p class="label">ML Algorithm</p>
+              <p>Random Forest Classifier with SMOTE oversampling for class imbalance.</p>
+            </div>
+          </div>
+          <div class="stat-strip">
+            <div class="stat"><span class="stat__num">94.2%</span><span class="stat__label">Precision</span></div>
+            <div class="stat"><span class="stat__num">12.5%</span><span class="stat__label">Cost Reduction</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-study case-study--reverse" data-reveal>
+        <div class="case-study__body">
+          <div class="case-study__top">
+            <h3>Supply Chain Optimization</h3>
+            <span class="meta">2024 &bull; Analytics</span>
+          </div>
+          <div class="case-study__cols">
+            <div>
+              <p class="label">Business Challenge</p>
+              <p>Optimizing multi-modal logistics to reduce lead times by 15% across EMEA.</p>
+            </div>
+            <div>
+              <p class="label">EDA Process</p>
+              <p>Geospatial time-series analysis and bottleneck detection in transit nodes.</p>
+            </div>
+          </div>
+          <div class="stat-strip">
+            <div class="stat"><span class="stat__num">-18%</span><span class="stat__label">Lead Time</span></div>
+            <div class="stat"><span class="stat__num">3.2M</span><span class="stat__label">Data Points</span></div>
+          </div>
+        </div>
+        <div class="case-study__media case-study__media--alt">
+          <svg viewBox="0 0 420 320" class="chart-art" xmlns="http://www.w3.org/2000/svg">
+            <rect width="420" height="320" fill="#f3ede6"/>
+            <g id="network" stroke="#c9a98f" stroke-width="1" opacity="0.7"></g>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LIVE MONITORING ===== -->
+  <section class="monitor" id="monitor">
+    <div class="container monitor__inner">
+      <div class="monitor__copy" data-reveal>
+        <h2>Live Model Monitoring</h2>
+        <p>This interactive dashboard demonstrates my approach to production-grade model monitoring. Track drift, accuracy, and latency in real-time with automated alerting systems.</p>
+        <ul class="checklist">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> Automated retraining triggers</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> Feature importance visualizations</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> A/B testing experimentation framework</li>
+        </ul>
+      </div>
+
+      <div class="monitor__device" data-reveal>
+        <div class="laptop">
+          <div class="laptop__screen">
+            <div class="dash">
+              <div class="dash__top">
+                <span class="dash__title">Machine Learning Dashboard</span>
+                <span class="dash__dot"></span>
+              </div>
+              <div class="dash__stats">
+                <div>
+                  <p class="dash__label">Predictive Metrics</p>
+                  <p class="dash__value">94.5% <small>(+1.2%)</small></p>
+                </div>
+                <div>
+                  <p class="dash__label">Model Performance (Last 30 Days)</p>
+                  <p class="dash__value">98/100</p>
+                </div>
+                <div>
+                  <p class="dash__label">False Positive Rate</p>
+                  <p class="dash__value">2%</p>
+                </div>
+              </div>
+              <svg viewBox="0 0 320 90" class="dash__chart" preserveAspectRatio="none">
+                <polyline points="0,70 30,68 60,55 90,60 120,45 150,48 180,30 210,35 240,20 270,18 300,8 320,5" fill="none" stroke="#ff6b8b" stroke-width="3"/>
+              </svg>
+              <div class="dash__bottom">
+                <span>LIVE DATA STREAMING</span>
+                <span class="dash__status">DEPLOYED</span>
+                <span>GLOBAL_TRANSACTIONS_v4</span>
+              </div>
+            </div>
+          </div>
+          <div class="laptop__base"></div>
+        </div>
+        <button class="btn btn--light explore-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+          Explore Interactive
+        </button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" id="contact">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <a href="#top" class="logo">Data<span>Analyst</span>.io</a>
+      <p>&copy; 2024 Data Analyst Portfolio. All rights reserved. Precision in Analytics. Translating complexity into clarity.</p>
+    </div>
+    <div class="footer__col">
+      <p class="footer__heading">Connect</p>
+      <a href="#">LinkedIn</a>
+      <a href="#">GitHub</a>
+    </div>
+    <div class="footer__col">
+      <p class="footer__heading">Resources</p>
+      <a href="#">Open Source</a>
+      <a href="#">Email</a>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <a href="#">Privacy Policy</a>
+    <a href="#">Cookie Settings</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
