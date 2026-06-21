@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rizqy Amanda — About &amp; CV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<header class="navbar">
+  <div class="container navbar__inner">
+    <a href="index.html" class="logo">Rizqy<span> Amanda</span></a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html#hero">Portfolio</a>
+      <a href="index.html#expertise">Expertise</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="about.html" class="active">About</a>
+    </nav>
+
+    <div class="navbar__actions">
+      <button id="themeToggle" class="theme-toggle" aria-label="Ganti mode tampilan" title="Ganti mode terang/gelap">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+      </button>
+      <a href="#contact" class="btn btn--primary">Contact Me</a>
+      <button id="navToggle" class="nav-toggle" aria-label="Buka menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== CV HERO : PHOTO + IDENTITY SUMMARY ===== -->
+  <section class="cv-hero">
+    <div class="container cv-hero__grid">
+
+      <div class="cv-photo" data-reveal>
+        <div class="cv-photo__frame">
+          <img src="assets/profile.jpg" alt="Rizqy Amanda" class="profile-img" aria-label="Ilustrasi avatar profesional">
+          <span class="cv-photo__tag">Data Analyst</span>
+        </div>
+        <h1 class="cv-name">Rizqy Amanda</h1>
+        <p class="cv-role">Information System Student</p>
+      </div>
+
+      <div class="identity-card" data-reveal>
+        <div class="identity-card__head">
+          <span class="identity-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 4-6 8-6s8 2 8 6"></path></svg>
+          </span>
+          <h2>Identity Summary</h2>
+        </div>
+        <p>Information Systems student who enjoys turning messy, raw datasets into decisions people can actually act on. Comfortable across the full analytics lifecycle — from ETL and statistical testing to deploying machine learning models as interactive dashboards. Currently sharpening NLP and cloud-deployment skills while contributing to campus research on predictive analytics.</p>
+        <p>Outside coursework, I build small end-to-end projects to practice shipping models that survive contact with real, messy data — not just notebooks.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== TECHNICAL ARSENAL ===== -->
+  <section class="section section--muted" id="hardskill">
+    <div class="container">
+      <p class="eyebrow" data-reveal>Capabilities</p>
+      <h2 data-reveal>Technical Arsenal</h2>
+
+      <div class="arsenal-grid" data-reveal>
+        <div class="arsenal-col">
+          <p class="arsenal-col__title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+            Languages
+          </p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">SQL</span>
+            <span class="tag">R</span>
+          </div>
+        </div>
+
+        <div class="arsenal-col">
+          <p class="arsenal-col__title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14a9 3 0 0 0 18 0V5"></path><path d="M3 12a9 3 0 0 0 18 0"></path></svg>
+            Data Tools
+          </p>
+          <div class="tags">
+            <span class="tag">Pandas</span>
+            <span class="tag">Excel</span>
+            <span class="tag">Power BI</span>
+          </div>
+        </div>
+
+        <div class="arsenal-col">
+          <p class="arsenal-col__title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 0-4 4v1.17A4 4 0 0 0 4 11v0a4 4 0 0 0 1.34 7.45A4 4 0 0 0 9 22h6a4 4 0 0 0 3.66-3.55A4 4 0 0 0 20 11v0a4 4 0 0 0-4-3.83V6a4 4 0 0 0-4-4Z"></path></svg>
+            Machine Learning
+          </p>
+          <div class="tags">
+            <span class="tag">Scikit-learn</span>
+            <span class="tag">TensorFlow</span>
+            <span class="tag">PyTorch</span>
+          </div>
+        </div>
+
+        <div class="arsenal-col">
+          <p class="arsenal-col__title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+            AI Tools
+          </p>
+          <div class="tags">
+            <span class="tag">NLP</span>
+            <span class="tag">Hugging Face</span>
+            <span class="tag">OpenAI API</span>
+          </div>
+        </div>
+
+        <div class="arsenal-col">
+          <p class="arsenal-col__title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg>
+            Cloud
+          </p>
+          <div class="tags">
+            <span class="tag">AWS</span>
+            <span class="tag">GCP</span>
+            <span class="tag">Docker</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROFESSIONAL JOURNEY ===== -->
+  <section class="section" id="journey">
+    <div class="container">
+      <p class="eyebrow" data-reveal>Career Path</p>
+      <h2 data-reveal>Professional Journey</h2>
+
+      <div class="timeline" data-reveal>
+        <div class="timeline__item">
+          <span class="timeline__dot"></span>
+          <div class="timeline__content">
+            <div class="timeline__top">
+              <h3>Data Analyst Intern</h3>
+              <span class="meta">2024 &mdash; Present</span>
+            </div>
+            <p class="timeline__org">PT Teknologi Nusantara</p>
+            <p class="timeline__desc">Built automated reporting pipelines and a fraud-flagging model that cut manual review time by 30%.</p>
+          </div>
+        </div>
+
+        <div class="timeline__item">
+          <span class="timeline__dot"></span>
+          <div class="timeline__content">
+            <div class="timeline__top">
+              <h3>Research Assistant</h3>
+              <span class="meta">2023 &mdash; 2024</span>
+            </div>
+            <p class="timeline__org">Data Science Lab, Universitas Teknologi Indonesia</p>
+            <p class="timeline__desc">Supported NLP research on sentiment analysis of public policy discourse; co-authored one conference paper.</p>
+          </div>
+        </div>
+
+        <div class="timeline__item">
+          <span class="timeline__dot"></span>
+          <div class="timeline__content">
+            <div class="timeline__top">
+              <h3>B.Sc. in Information Systems</h3>
+              <span class="meta">2021 &mdash; Present</span>
+            </div>
+            <p class="timeline__org">Universitas Teknologi Indonesia</p>
+            <p class="timeline__desc">Coursework focused on database systems, applied statistics, and software engineering.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICATIONS & SOFT SKILLS ===== -->
+  <section class="section section--muted" id="credentials">
+    <div class="container credentials-grid">
+
+      <div data-reveal>
+        <p class="eyebrow">Achievements</p>
+        <h2>Certifications</h2>
+        <div class="cert-list">
+          <div class="cert-badge">
+            <span class="cert-badge__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6 6 1-4.5 4.5 1 6L12 17l-5.5 2.5 1-6L3 9l6-1z"></path></svg>
+            </span>
+            <div>
+              <p class="cert-badge__title">Google Data Analytics Professional Certificate</p>
+              <p class="cert-badge__sub">Coursera &middot; 2024</p>
+            </div>
+          </div>
+          <div class="cert-badge">
+            <span class="cert-badge__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6 6 1-4.5 4.5 1 6L12 17l-5.5 2.5 1-6L3 9l6-1z"></path></svg>
+            </span>
+            <div>
+              <p class="cert-badge__title">Belajar Machine Learning untuk Pemula</p>
+              <p class="cert-badge__sub">Dicoding &middot; 2023</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div data-reveal>
+        <p class="eyebrow">Beyond the Code</p>
+        <h2>Soft Skills</h2>
+        <div class="tags tags--pills">
+          <span class="tag tag--pill">Critical Thinking</span>
+          <span class="tag tag--pill">Communication</span>
+          <span class="tag tag--pill">Team Collaboration</span>
+          <span class="tag tag--pill">Problem Solving</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== DOWNLOAD CTA ===== -->
+  <section class="cta-bar">
+    <div class="container cta-bar__inner" data-reveal>
+      <p>Want the complete picture, formatted and ready to share?</p>
+      <button id="downloadFullCv" class="btn btn--light">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+        Download Full CV (PDF)
+      </button>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" id="contact">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <a href="index.html" class="logo">Rizqy<span> Amanda</span></a>
+      <p>&copy; 2024 Rizqy Amanda. All rights reserved. Precision in Analytics. Translating complexity into clarity.</p>
+    </div>
+    <div class="footer__col">
+      <p class="footer__heading">Connect</p>
+      <a href="#">LinkedIn</a>
+      <a href="#">GitHub</a>
+    </div>
+    <div class="footer__col">
+      <p class="footer__heading">Resources</p>
+      <a href="#">Open Source</a>
+      <a href="#">Email</a>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <a href="#">Privacy Policy</a>
+    <a href="#">Cookie Settings</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

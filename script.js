@@ -191,6 +191,50 @@
     sections.forEach(function (s) { navObserver.observe(s); });
   }
 
+  /* ---------- Download Full CV (about.html) ---------- */
+  var downloadFullCv = document.getElementById("downloadFullCv");
+  if (downloadFullCv) {
+    downloadFullCv.addEventListener("click", function () {
+      var content =
+        "RIZQY AMANDA\n" +
+        "Information System Student\n\n" +
+        "IDENTITY SUMMARY\n" +
+        "Information Systems student who enjoys turning messy, raw datasets into decisions\n" +
+        "people can actually act on. Comfortable across the full analytics lifecycle, from ETL\n" +
+        "and statistical testing to deploying machine learning models as interactive dashboards.\n\n" +
+        "TECHNICAL ARSENAL\n" +
+        "- Languages: Python, SQL, R\n" +
+        "- Data Tools: Pandas, Excel, Power BI\n" +
+        "- Machine Learning: Scikit-learn, TensorFlow, PyTorch\n" +
+        "- AI Tools: NLP, Hugging Face, OpenAI API\n" +
+        "- Cloud: AWS, GCP, Docker\n\n" +
+        "PROFESSIONAL JOURNEY\n" +
+        "1. Data Analyst Intern, PT Teknologi Nusantara (2024 - Present)\n" +
+        "   Built automated reporting pipelines and a fraud-flagging model that cut manual\n" +
+        "   review time by 30%.\n" +
+        "2. Research Assistant, Data Science Lab, Universitas Teknologi Indonesia (2023 - 2024)\n" +
+        "   Supported NLP research on sentiment analysis of public policy discourse.\n" +
+        "3. B.Sc. in Information Systems, Universitas Teknologi Indonesia (2021 - Present)\n" +
+        "   Coursework in database systems, applied statistics, and software engineering.\n\n" +
+        "CERTIFICATIONS\n" +
+        "- Google Data Analytics Professional Certificate (Coursera, 2024)\n" +
+        "- Belajar Machine Learning untuk Pemula (Dicoding, 2023)\n\n" +
+        "SOFT SKILLS\n" +
+        "Critical Thinking, Communication, Team Collaboration, Problem Solving\n\n" +
+        "Catatan: ini adalah berkas CV contoh. Ganti tombol ini agar mengunduh file PDF asli Anda.\n";
+
+      var blob = new Blob([content], { type: "text/plain;charset=utf-8" });
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement("a");
+      a.href = url;
+      a.download = "CV-Rizqy-Amanda.txt";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    });
+  }
+
   /* ---------- Explore Interactive button ---------- */
   var exploreBtn = document.querySelector(".explore-btn");
   if (exploreBtn) {
